@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Profile | SafeHer</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <header>
+    <nav>
+      <h1 class="logo">SafeHer</h1>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="dashboard.html">Dashboard</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="profile.html" class="active">Profile</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="page-profile-container">
+    
+    <section class="profile-box-card" id="form-section">
+      <h2>Create Your Profile</h2>
+      <p class="profile-desc">Lengkapi data diri untuk mendapatkan pengalaman keamanan yang lebih personal.</p>
+
+      <form class="profile-form" id="profileForm">
+        <div class="form-group">
+          <label>Nama Lengkap</label>
+          <input type="text" id="fullname" placeholder="Full Name" required>
+        </div>
+
+        <div class="form-group">
+          <label>Nomor Telepon</label>
+          <input type="tel" id="phone" placeholder="Phone Number" required>
+        </div>
+
+        <div class="form-group">
+          <label>Alamat Email</label>
+          <input type="email" id="email" placeholder="Email Address" required>
+        </div>
+
+        <div class="form-group">
+          <label>Kota Tinggal</label>
+          <input type="text" id="city" placeholder="City" required>
+        </div>
+
+        <div class="form-group">
+          <label>Jenis Kelamin</label>
+          <select id="gender" required>
+            <option value="" disabled selected>Pilih Gender...</option>
+            <option value="Perempuan">Perempuan</option>
+            <option value="Laki-Laki">Laki-Laki</option>
+            <option value="Tidak Ingin Menyebutkan">Prefer not to say</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label>Informasi Darurat / Catatan Medis</label>
+          <textarea id="emergency_info" placeholder="Emergency Contact info..." required></textarea>
+        </div>
+
+        <button type="submit" class="btn-primary" style="width: 100%;">Save Profile / Simpan Profil</button>
+      </form>
+    </section>
+
+    <section class="profile-box-card" id="data-section" style="display: none;">
+      <h2>Your Profile</h2>
+      <p class="profile-desc">Data identitas keamanan Anda yang terdaftar</p>
+      
+      <div class="avatar-container">
+        <div class="avatar-circle-blank">
+          <span id="avatar-initial">U</span>
+        </div>
+      </div>
+
+      <div class="profile-info-list">
+        <div class="info-item">
+          <label>Nama</label>
+          <div class="info-box"><span id="lbl-name">-</span></div>
+        </div>
+
+        <div class="info-item">
+          <label>Telepon</label>
+          <div class="info-box"><span id="lbl-phone">-</span></div>
+        </div>
+
+        <div class="info-item">
+          <label>Email</label>
+          <div class="info-box"><span id="lbl-email">-</span></div>
+        </div>
+
+        <div class="info-item">
+          <label>Kota & Gender</label>
+          <div class="info-box"><span id="lbl-meta">-</span></div>
+        </div>
+
+        <div class="info-item">
+          <label>Info Darurat</label>
+          <div class="info-box"><span id="lbl-info">-</span></div>
+        </div>
+      </div>
+      
+      <button type="button" class="outline-btn" id="btnEdit" style="width: 100%; margin-bottom: 10px; cursor: pointer;">Edit Data Diri</button>
+      
+      <button type="button" id="btnLogout" style="width: 100%; padding: 12px; background-color: #dc3545; color: white; border: none; border-radius: 8px; font-weight: bold; cursor: pointer; transition: 0.3s;">Logout & Hapus Profil</button>
+    </section>
+
+  </main>
+
+  <footer>
+    <h3>SafeHer</h3>
+    <p>Platform Keamanan dan Dukungan Perempuan Indonesia</p>
+    <p>© 2026 SafeHer. All Rights Reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
